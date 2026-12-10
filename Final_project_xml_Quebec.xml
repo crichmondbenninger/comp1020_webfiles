@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProvincialRegistry province="Quebec">
+<Vehicle>
+	<vin>WDBHA33E7XF787124</vin>
+	<make>Mercedes-Benz</make>
+	<model>C-Class</model>
+	<year>1999</year>
+	<colour>White</colour>
+	<status>Stolen</status>
+	<licenseplate>RV8_41T</licenseplate>
+	
+	<owner>
+	<name>Bruce Banner</name>
+	<address>27_Cedar_Finch_Crescent</address>
+	<phonenumber>752-038-0792</phonenumber>
+	<driverslicense>B473829156047</driverslicense>
+	<email>b.banner@gmail.com</email>
+	<type>Individual</type>
+	</owner>
+</Vehicle>
+
+<Vehicle>
+	<vin>4VG7DARH2XN771968</vin>
+	<make>Volvo</make>
+	<model>VN</model>
+	<year>1999</year>
+	<colour>Black</colour>
+	<status>Active</status>
+	<licenseplate>TNP-938</licenseplate>
+	
+	<owner>
+	<name>Clint Barton</name>
+	<address>903 Prairie Glass Avenue</address>
+	<phonenumber>822-773-3960</phonenumber>
+	<driverslicense>8472916</driverslicense>
+	<email>c.barton@gmail.com</email>
+	<type>Individual</type>
+	</owner>
+</Vehicle>
+
+<Vehicle>
+	<vin>1GNFC13C37R268969</vin>
+	<make>Chevrolet</make>
+	<model>Tahoe</model>
+	<year>2007</year>
+	<colour>Pink</colour>
+	<status>Stolen</status>
+	<licenseplate>614-HNB</licenseplate>
+	
+	<owner>
+	<name>Wally West</name>
+	<address>412_Snowberry_Lane,_Alderbrook</address>
+	<phonenumber>217-877-2493</phonenumber>
+	<driverslicense>38472915</driverslicense>
+	<email>w.west@gmail.com</email>
+	<type>Individual</type>
+	</owner>
+</Vehicle>
+
+<Vehicle>
+	<vin>JF2SHABC2DG416421</vin>
+	<make>Subaru</make>
+	<model>Forester</model>
+	<year>2013</year>
+	<colour>Green</colour>
+	<status>Active</status>
+	<licenseplate>JKL_529</licenseplate>
+	
+	<owner>
+	<name>Bruce Wayne</name>
+	<address>8_Copper_Kettle_Street</address>
+	<phonenumber>139-141-1448</phonenumber>
+	<driverslicense>SMITJJA45A12</driverslicense>
+	<email>b.wayne@gmail.com</email>
+	<type>Individual</type>
+	</owner>
+</Vehicle>
+
+<Vehicle>
+	<vin>4S3BWAC69M3005795</vin>
+	<make>Subaru</make>
+	<model>Legacy</model>
+	<year>2021</year>
+	<colour>Blue</colour>
+	<status>Stolen</status>
+	<licenseplate>FGH-804</licenseplate>
+	
+	<owner>
+	<name>Diana Prince</name>
+	<address>735_Juniper_Tide_Road</address>
+	<phonenumber>485-459-1247</phonenumber>
+	<driverslicense>BROWN-150385004</driverslicense>
+	<email>d.prince@gmail.com</email>
+	<type>Individual</type>
+	</owner>
+</Vehicle>
+</ProvincialRegistry>

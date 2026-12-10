@@ -1,0 +1,95 @@
+{
+	"vehicles": [
+		{
+			"vin": "1FDNW20L8YE045737",
+			"make": "Ford",
+			"model": "F-250",
+			"year": 2000,
+			"colour": "Red",
+			"status": "Active",
+			"licenseplate": "DMKR 482",
+		
+			"owner": {
+				"name": "Stark Industries",
+				"address": "184 Maple Lantern Road",
+				"phonenumber": "305-376-4252",
+				"driverslicense": "",
+				"email": "",
+				"type": "Corporate"
+			}
+		},
+		{
+			"vin": "WDBHA33E7XF787124",
+			"make": "Mercedes-Benz",
+			"model": "C-Class",
+			"year": 1999,
+			"colour": "White",
+			"status": "Stolen",
+			"licenseplate": "RV8 41T",
+		
+			"owner": {
+				"name": "Bruce Banner",
+				"address": "27 Cedar Finch Crescent",
+				"phonenumber": "752-038-0792",
+				"driverslicense": "B473829156047",
+				"email": "b.banner@gmail.com",
+				"type": "Individual"
+			}
+		},
+		{
+			"vin": "1FTYR11X6YT356132",
+			"make": "Ford",
+			"model": "Ranger",
+			"year": 2000,
+			"colour": "Electric Blue",
+			"status": "Exported",
+			"licenseplate": "JMW 317",
+		
+			"owner": {
+				"name": "Clark Kent",
+				"address": "56 Silver Birch Court",
+				"phonenumber": "897-742-6617",
+				"driverslicense": "R739284615",
+				"email": "c.kent@gmail.com",
+				"type": "Individual"
+			}
+		},
+		{
+			"vin": "1G8AN14F83Z127860",
+			"make": "Saturn",
+			"model": "Ion",
+			"year": 2003,
+			"colour": "Maroon",
+			"status": "Exported",
+			"licenseplate": "492-NBX",
+		
+			"owner": {
+				"name": "Steve Rogers",
+				"address": "229 Driftwood Meadow Way",
+				"phonenumber": "308-862-4646",
+				"driverslicense": "5829471",
+				"email": "s.rogers@gmail.com",
+				"type": "Individual"
+			}
+		},
+		{
+			"vin": "1FT8X3AT9PED46733",
+			"make": "Ford",
+			"model": "F-350 SD",
+			"year": 2023,
+			"colour": "Black",
+			"status": "Active",
+			"licenseplate": "385-KPT",
+		
+			"owner": {
+				"name": "Natasha Romanoff",
+				"address": "14 Aurora Creek Boulevard",
+				"phonenumber": "804-487-8358",
+				"driverslicense": "84729",
+				"email": "n.romanoff@gmail.com",
+				"type": "Individual"
+			}
+		}
+	]
+}
+		
